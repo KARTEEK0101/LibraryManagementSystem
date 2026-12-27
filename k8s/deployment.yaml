@@ -1,0 +1,35 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: librarymanagementsystem
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: librarymanagementsystem
+
+  template:
+    metadata:
+      labels:
+        app: librarymanagementsystem
+
+    spec:
+      containers:
+        - name: librarymanagementsystem
+          image: sandeepakshay6699/librarymanagementsystem:latest
+
+          ports:
+            - containerPort: 8080
+
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "256Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+
