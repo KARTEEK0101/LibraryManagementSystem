@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: librarymanagementsystem
-          image: sandeepakshay6699/librarymanagementsystem:eedca6b1f58b458578a73e0f19ee7524094d1b01
+          image: sandeepakshay6699/librarymanagementsystem:c4d343a4e26b311b319117ab23e29f272a682511
 
           ports:
             - containerPort: 8080
